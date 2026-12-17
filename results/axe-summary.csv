@@ -1,0 +1,7 @@
+page,rule,impact,nodes,help
+login,page-has-heading-one,moderate,1,"Page should contain a level-one heading"
+login,region,moderate,1,"All page content should be contained by landmarks"
+inventory,page-has-heading-one,moderate,1,"Page should contain a level-one heading"
+cart,page-has-heading-one,moderate,1,"Page should contain a level-one heading"
+checkout-step-one,page-has-heading-one,moderate,1,"Page should contain a level-one heading"
+checkout-step-two,page-has-heading-one,moderate,1,"Page should contain a level-one heading"
