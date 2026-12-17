@@ -57,5 +57,7 @@ The axe scan prints a per-page violation list and writes the JSON and CSV summar
 
 ## Links
 
+- X post: https://x.com/usifZcs/status/2133492241779814466
+- Write-up: https://dev.to/usifz/the-cart-nobody-could-reach-an-accessibility-audit-of-a-demo-storefront-pn
 - Repository: https://github.com/Gsj0/accessibility-audit
 - Tags: #QA #Accessibility #A11y #Testing
